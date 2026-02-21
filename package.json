@@ -1,0 +1,34 @@
+{
+  "dependencies": {
+    "@lottiefiles/dotlottie-react": "^0.18.1",
+    "@tailwindcss/vite": "^4.2.0",
+    "date-fns": "^4.1.0",
+    "i18next": "^25.8.13",
+    "lottie-react": "^2.4.1",
+    "lucide-react": "^0.575.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-i18next": "^16.5.4",
+    "tailwindcss": "^4.2.0"
+  },
+  "name": "tracker",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.4",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1"
+  },
+  "type": "module"
+}
